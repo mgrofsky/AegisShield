@@ -6,4 +6,4 @@
 # Never install it into the app's environment: garak 0.17.1 downgrades openai
 # and pulls in torch. The app runs garak only as a subprocess, so it never
 # imports it. It is not in requirements.txt, CI, or the Docker image.
-garak==0.17.1
+garak==0.18.0
